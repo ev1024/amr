@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/ev1024/amr/compare/v0.4.1...v0.5.0) (2026-12-28)
+
+
+### Features
+
+* hide clean repositories in amr status ([160a076](https://github.com/ev1024/amr/commit/160a0766b2ad7a2ad5865d853f40fe1bd9d9b990))
+
 ## [0.4.1](https://github.com/ev1024/amr/compare/v0.4.0...v0.4.1) (2026-10-18)
 
 
