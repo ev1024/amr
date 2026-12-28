@@ -12,6 +12,9 @@ import (
 	"github.com/spf13/cobra"
 )
 
+// Значение флага --hide-clean у amr status.
+var hideClean bool
+
 var statusCmd = &cobra.Command{
 	Use:   "status [<path>...]",
 	Short: "Show branch and changes of repositories",
@@ -85,7 +88,7 @@ func statusCommand(cmd *cobra.Command, args []string) error {
 
 	printed := false
 
-	if len(clean) > 0 {
+	if !hideClean && len(clean) > 0 {
 		cmd.Println(output.SuccessStyle.Render("Clean:"))
 
 		cleanTable := output.NewTable("Repository", "Branch")
@@ -97,6 +100,11 @@ func statusCommand(cmd *cobra.Command, args []string) error {
 		cmd.Println(cleanTable.String())
 
 		printed = true
+	}
+
+	if hideClean && len(attention) == 0 && len(unavailable) == 0 {
+		cmd.Println("All repositories are clean.")
+		return nil
 	}
 
 	if len(attention) > 0 {
@@ -139,8 +147,13 @@ func statusCommand(cmd *cobra.Command, args []string) error {
 		cmd.Println()
 	}
 
+	cleanCount := len(clean)
+	if hideClean {
+		cleanCount = 0
+	}
+
 	cmd.Println(output.Summary(
-		output.SummaryLine{Symbol: "✓", Style: output.SuccessStyle, Count: len(clean), Label: "clean"},
+		output.SummaryLine{Symbol: "✓", Style: output.SuccessStyle, Count: cleanCount, Label: "clean"},
 		output.SummaryLine{Symbol: "•", Style: output.NoticeStyle, Count: len(attention), Label: "need attention"},
 		output.SummaryLine{Symbol: "✗", Style: output.ErrorStyle, Count: len(unavailable), Label: "unavailable"},
 	))
@@ -198,6 +211,7 @@ func formatStatus(summary git.StatusSummary) string {
 }
 
 func init() {
+	statusCmd.Flags().BoolVar(&hideClean, "hide-clean", false, "hide repositories with no changes")
 	addGroupFilterFlag(statusCmd)
 	amrCmd.AddCommand(statusCmd)
 }

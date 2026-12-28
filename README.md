@@ -86,7 +86,7 @@ Every command except `init` can be run from any folder inside the workspace: `am
 | `amr remove <path>...` | Remove repositories from the workspace (files on disk are kept) |
 | `amr list` | Show added repositories and their groups |
 | `amr clone` | Clone repositories that are missing on disk |
-| `amr status` | Show branch and changes of repositories |
+| `amr status` | Show branch and changes of repositories. `--hide-clean` shows only repositories that need attention |
 | `amr pull` | Pull changes into repositories without local changes (fast-forward only) |
 | `amr sync` | Update the workspace config (if it is a Git repository), clone what is missing and pull the rest |
 | `amr run -- <command>...` | Run a command in repositories |
