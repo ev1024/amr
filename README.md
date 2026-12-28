@@ -2,7 +2,7 @@
 
 English | [Русский](README.ru.md)
 
-**amr** (Amatsu multi-repo) is a command-line tool that helps you work with many Git repositories as one workspace.
+**amr** (All My Repos) is a command-line tool that helps you work with many Git repositories as one workspace.
 
 Clone every repository with one command, see the state of each one, update everything at once, or run a command in all repositories.
 

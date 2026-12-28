@@ -12,8 +12,8 @@ var jobs int
 
 var amrCmd = &cobra.Command{
 	Use:           "amr",
-	Short:         "Amatsu multi-repo: manage many Git repositories as one workspace",
-	Long:          "amr (Amatsu multi-repo) is a command-line tool for managing multiple Git repositories from a single interface.",
+	Short:         "All My Repos: manage many Git repositories as one workspace",
+	Long:          "amr (All My Repos) is a command-line tool for managing multiple Git repositories from a single interface.",
 	Version:       fmt.Sprintf("%s (commit: %s)", buildVersion(), buildCommit()),
 	SilenceErrors: true,
 	SilenceUsage:  true,
