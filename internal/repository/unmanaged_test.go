@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/amatsu-tech/amr/internal/gittest"
+	"github.com/ev1024/amr/internal/gittest"
 )
 
 func TestUnmanaged(t *testing.T) {

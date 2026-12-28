@@ -14,7 +14,7 @@ amr needs [Git](https://git-scm.com) to be installed.
 
 ### Download a ready binary
 
-Ready-made archives are on the [Releases](https://github.com/amatsu-tech/amr/releases) page:
+Ready-made archives are on the [Releases](https://github.com/ev1024/amr/releases) page:
 
 | System | File |
 | --- | --- |
@@ -43,7 +43,7 @@ xattr -d com.apple.quarantine /usr/local/bin/amr
 Works on macOS, Linux and Windows. Requires [Go](https://go.dev/dl/):
 
 ```bash
-go install github.com/amatsu-tech/amr/cmd/amr@latest
+go install github.com/ev1024/amr/cmd/amr@latest
 ```
 
 `amr` is installed into `~/go/bin` (`%USERPROFILE%\go\bin` on Windows), this folder needs to be in `PATH`.

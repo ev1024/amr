@@ -4,7 +4,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/amatsu-tech/amr/internal/git"
+	"github.com/ev1024/amr/internal/git"
 )
 
 // Префикс сообщения стешей amr: отличает их от обычных git stash.

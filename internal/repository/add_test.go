@@ -7,8 +7,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/amatsu-tech/amr/internal/gittest"
-	"github.com/amatsu-tech/amr/internal/workspace"
+	"github.com/ev1024/amr/internal/gittest"
+	"github.com/ev1024/amr/internal/workspace"
 )
 
 func TestAdd(t *testing.T) {

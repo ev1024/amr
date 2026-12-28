@@ -20,8 +20,8 @@ builds:
       - arm64
     ldflags:
       - -s -w
-      - -X github.com/amatsu-tech/amr/internal/cli.version={{ .Tag }}
-      - -X github.com/amatsu-tech/amr/internal/cli.commit={{ .ShortCommit }}
+      - -X github.com/ev1024/amr/internal/cli.version={{ .Tag }}
+      - -X github.com/ev1024/amr/internal/cli.commit={{ .ShortCommit }}
 
 archives:
   - id: amr

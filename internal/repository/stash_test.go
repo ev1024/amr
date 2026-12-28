@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/amatsu-tech/amr/internal/gittest"
+	"github.com/ev1024/amr/internal/gittest"
 )
 
 func writeFile(t *testing.T, dir, name, content string) {

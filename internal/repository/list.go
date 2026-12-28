@@ -1,7 +1,7 @@
 package repository
 
 import (
-	"github.com/amatsu-tech/amr/internal/workspace"
+	"github.com/ev1024/amr/internal/workspace"
 )
 
 func List(root string) ([]Repository, error) {

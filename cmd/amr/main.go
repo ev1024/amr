@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/amatsu-tech/amr/internal/cli"
+	"github.com/ev1024/amr/internal/cli"
 )
 
 func main() {

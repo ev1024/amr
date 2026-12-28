@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/amatsu-tech/amr/internal/gittest"
+	"github.com/ev1024/amr/internal/gittest"
 )
 
 func TestRun(t *testing.T) {

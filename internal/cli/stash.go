@@ -9,11 +9,11 @@ import (
 	"text/tabwriter"
 	"time"
 
-	"github.com/amatsu-tech/amr/internal/cli/output"
-	"github.com/amatsu-tech/amr/internal/git"
-	"github.com/amatsu-tech/amr/internal/parallel"
-	"github.com/amatsu-tech/amr/internal/repository"
-	"github.com/amatsu-tech/amr/internal/workspace"
+	"github.com/ev1024/amr/internal/cli/output"
+	"github.com/ev1024/amr/internal/git"
+	"github.com/ev1024/amr/internal/parallel"
+	"github.com/ev1024/amr/internal/repository"
+	"github.com/ev1024/amr/internal/workspace"
 	"github.com/spf13/cobra"
 )
 

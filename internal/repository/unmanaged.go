@@ -3,7 +3,7 @@ package repository
 import (
 	"slices"
 
-	"github.com/amatsu-tech/amr/internal/workspace"
+	"github.com/ev1024/amr/internal/workspace"
 )
 
 // Unmanaged возвращает найденные в workspace репозитории, которых ещё нет в конфиге.

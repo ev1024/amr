@@ -1,4 +1,4 @@
-module github.com/amatsu-tech/amr
+module github.com/ev1024/amr
 
 go 1.26.0
 

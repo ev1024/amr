@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/amatsu-tech/amr/internal/gittest"
+	"github.com/ev1024/amr/internal/gittest"
 )
 
 // clonedRepo клонирует remote в workspace и возвращает Repository для него.

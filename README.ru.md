@@ -14,7 +14,7 @@
 
 ### Скачать готовый файл
 
-Готовые архивы лежат на странице [Releases](https://github.com/amatsu-tech/amr/releases):
+Готовые архивы лежат на странице [Releases](https://github.com/ev1024/amr/releases):
 
 | Система | Файл |
 | --- | --- |
@@ -43,7 +43,7 @@ xattr -d com.apple.quarantine /usr/local/bin/amr
 Работает на macOS, Linux и Windows. Нужен [Go](https://go.dev/dl/):
 
 ```bash
-go install github.com/amatsu-tech/amr/cmd/amr@latest
+go install github.com/ev1024/amr/cmd/amr@latest
 ```
 
 `amr` устанавливается в `~/go/bin` (на Windows — в `%USERPROFILE%\go\bin`), эта папка должна быть в `PATH`.

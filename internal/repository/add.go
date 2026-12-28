@@ -5,8 +5,8 @@ import (
 	"os"
 	"slices"
 
-	"github.com/amatsu-tech/amr/internal/git"
-	"github.com/amatsu-tech/amr/internal/workspace"
+	"github.com/ev1024/amr/internal/git"
+	"github.com/ev1024/amr/internal/workspace"
 )
 
 type AddResult struct {

@@ -4,7 +4,7 @@ import (
 	"io/fs"
 	"path/filepath"
 
-	"github.com/amatsu-tech/amr/internal/git"
+	"github.com/ev1024/amr/internal/git"
 )
 
 // Scan рекурсивно ищет git-репозитории внутри workspace. Внутрь найденного

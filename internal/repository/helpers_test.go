@@ -3,7 +3,7 @@ package repository
 import (
 	"testing"
 
-	"github.com/amatsu-tech/amr/internal/workspace"
+	"github.com/ev1024/amr/internal/workspace"
 )
 
 func newWorkspace(t *testing.T) string {

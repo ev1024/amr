@@ -3,8 +3,8 @@ package cli
 import (
 	"slices"
 
-	"github.com/amatsu-tech/amr/internal/cli/output"
-	"github.com/amatsu-tech/amr/internal/repository"
+	"github.com/ev1024/amr/internal/cli/output"
+	"github.com/ev1024/amr/internal/repository"
 	"github.com/spf13/cobra"
 )
 

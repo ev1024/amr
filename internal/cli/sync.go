@@ -5,9 +5,9 @@ import (
 	"slices"
 
 	"charm.land/lipgloss/v2"
-	"github.com/amatsu-tech/amr/internal/cli/output"
-	"github.com/amatsu-tech/amr/internal/parallel"
-	"github.com/amatsu-tech/amr/internal/repository"
+	"github.com/ev1024/amr/internal/cli/output"
+	"github.com/ev1024/amr/internal/parallel"
+	"github.com/ev1024/amr/internal/repository"
 	"github.com/spf13/cobra"
 )
 

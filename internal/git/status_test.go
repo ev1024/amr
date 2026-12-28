@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/amatsu-tech/amr/internal/gittest"
-	"github.com/amatsu-tech/amr/internal/parallel"
+	"github.com/ev1024/amr/internal/gittest"
+	"github.com/ev1024/amr/internal/parallel"
 )
 
 func TestParseStatus(t *testing.T) {

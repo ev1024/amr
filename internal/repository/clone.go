@@ -4,7 +4,7 @@ import (
 	"errors"
 	"os"
 
-	"github.com/amatsu-tech/amr/internal/git"
+	"github.com/ev1024/amr/internal/git"
 )
 
 type CloneOutcome int

@@ -1,7 +1,7 @@
 package cli
 
 import (
-	"github.com/amatsu-tech/amr/internal/workspace"
+	"github.com/ev1024/amr/internal/workspace"
 	"github.com/spf13/cobra"
 )
 

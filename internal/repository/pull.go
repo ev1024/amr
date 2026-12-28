@@ -1,6 +1,6 @@
 package repository
 
-import "github.com/amatsu-tech/amr/internal/git"
+import "github.com/ev1024/amr/internal/git"
 
 type PullOutcome int
 
